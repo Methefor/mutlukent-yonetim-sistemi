@@ -1,0 +1,101 @@
+# Mutlukent Yönetim Sistemi
+
+Z-raporu dashboard sistemi - Mutlukent Esenlik Hizmetleri A.Ş.
+
+## 🚀 Teknoloji Stack
+
+- **Frontend:** Vite 8 + React 19 + TypeScript 5.9
+- **UI:** Tailwind CSS 4.0 + shadcn/ui (Radix UI)
+- **State:** TanStack Query v5 + Zustand
+- **Backend:** Supabase (PostgreSQL + Auth + Storage)
+- **Deployment:** Vercel
+
+## 📦 Kurulum
+
+```bash
+# Dependencies
+pnpm install
+
+# Environment variables
+cp .env.local.example .env.local
+# .env.local dosyasını Supabase credentials ile doldur
+
+# Development server
+pnpm dev
+```
+
+## 🎨 Features (MVP)
+
+- ✅ Authentication (7 rol)
+- ✅ Z-raporu giriş formu
+- ✅ Dashboard (günlük/haftalık/aylık metrikler)
+- ✅ Raporlar listesi (filtreleme, export)
+- ✅ PWA (offline support)
+- ✅ Mobil-first responsive
+
+## 🔐 Demo Login
+
+**Geliştirme ortamı (mock):**
+
+- Email: `admin@mutlukent.com`
+- Password: `admin123`
+
+## 📁 Proje Yapısı
+
+```
+src/
+├── features/           # Feature-based modules
+│   ├── auth/
+│   ├── dashboard/
+│   ├── reports/
+│   └── settings/
+├── components/
+│   ├── layout/        # Header, Sidebar, BottomNav
+│   ├── providers/     # QueryClient, Theme
+│   └── ui/            # shadcn/ui components
+├── lib/
+│   ├── supabase.ts    # Supabase client
+│   ├── queryClient.ts # TanStack Query config
+│   └── mockData.ts    # Development mock data
+├── hooks/
+│   └── useMediaQuery.ts
+└── types/
+    └── database.ts    # Supabase DB types
+```
+
+## 🛠️ Development
+
+```bash
+# Dev server (port 3000)
+pnpm dev
+
+# Build
+pnpm build
+
+# Preview production build
+pnpm preview
+
+# Type check
+pnpm tsc --noEmit
+
+# Lint
+pnpm lint
+```
+
+## 🎯 Milestones
+
+- [x] **M1: Foundation** - Vite + Supabase + Auth + Layout
+- [ ] **M2: Core Features** - Z-raporu CRUD + Validations
+- [ ] **M3: Dashboard** - Charts + Metrics + Filtering
+- [ ] **M4: Polish** - PWA + Mobile optimization + Deploy
+
+## 📝 Notlar
+
+- Mobil-first tasarım (80% kullanıcı mobil)
+- TypeScript strict mode
+- Timeline yok, milestone bazlı
+- Süre baskısı yok, kalite öncelik
+
+## 📄 License
+
+Proprietary - Mutlukent Esenlik Hizmetleri A.Ş.
